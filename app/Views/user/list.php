@@ -1,0 +1,1 @@
+<h2>Data User</h2><?php foreach($users as $u): ?><p><?= $u['nama'] ?></p><?php endforeach; ?>

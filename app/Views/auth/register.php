@@ -1,0 +1,1 @@
+<h2>Register</h2><form method='post'><input name='nama'><input name='username'><input type='password' name='password'><button>Daftar</button></form>

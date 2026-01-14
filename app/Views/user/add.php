@@ -1,0 +1,1 @@
+<h2>Tambah User</h2><form method='post'><input name='nama'><input name='username'><input name='saldo'><button>Simpan</button></form>

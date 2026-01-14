@@ -1,0 +1,167 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.wrapper {
+    display: flex;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    background: #0f172a;
+    color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.brand h2 {
+    margin: 0;
+}
+
+.brand span {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+}
+
+.menu li {
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.menu li:hover,
+.menu .active {
+    background: #1e293b;
+}
+
+.logout {
+    color: #ff6b6b;
+}
+
+
+/* MAIN */
+
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+
+/* TOPBAR */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+
+/* ALERT */
+
+.alert-success {
+    background: #dcfce7;
+    color: #166534;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+
+/* LINK CARD (KLIK + HOVER )*/
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link:hover .card {
+    transform: translateY(-3px);
+    transition: 0.2s;
+}
+
+.card-link:hover .card {
+    transform: translateY(-3px);
+    transition: 0.2s;
+}
+
+
+/* ISI CARD */
+
+.card p {
+    margin: 0;
+    color: #64748b;
+}
+
+.card h2 {
+    margin-top: 10px;
+}
+
+.blue {
+    border-left: 5px solid #3b82f6;
+}
+
+.green {
+    border-left: 5px solid #22c55e;
+}
+
+.purple {
+    border-left: 5px solid #a855f7;
+}
+
+.orange {
+    border-left: 5px solid #f97316;
+}
+
+
+/* CONTENT */
+
+.content {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+.box ul {
+    padding-left: 18px;
+}

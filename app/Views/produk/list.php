@@ -1,0 +1,1 @@
+<h2>Data Produk</h2><?php foreach($produk as $p): ?><p><?= $p['nama'] ?></p><?php endforeach; ?>

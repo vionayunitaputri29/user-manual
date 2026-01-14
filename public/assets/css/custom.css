@@ -1,0 +1,43 @@
+body {
+    background: red !important;
+}
+
+.stat-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-radius: 16px;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+.bg-produk {
+    background: linear-gradient(135deg, #1abc9c, #16a085);
+}
+
+.bg-stok {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.bg-transaksi {
+    background: linear-gradient(135deg, #f39c12), #e67e22;
+}
+
+.bg-user {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.stat-card i {
+    font-size: 42px;
+    opacity: 0.3;
+}

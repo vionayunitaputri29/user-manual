@@ -1,0 +1,14 @@
+.hover-card:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-4px);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.btn-warning {
+    color: #000;
+}
